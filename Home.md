@@ -25,3 +25,4 @@ ai-storyteller will use GPT 3.5 (maybe someday GPT 4, one can dream of API acces
 - Use reflection / multi generation to pick the best of several generated options, or to judge pacing, tone, compatibility with conditioning info, etc.
 - Choose your own adventure mode???!!?!?!?!?
 - Read the stories aloud with text to speech
+- Loading screen game while the story is being written?
