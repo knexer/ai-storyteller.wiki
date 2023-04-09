@@ -26,3 +26,7 @@ ai-storyteller will use GPT 3.5 (maybe someday GPT 4, one can dream of API acces
 - Choose your own adventure mode???!!?!?!?!?
 - Read the stories aloud with text to speech
 - Loading screen game while the story is being written?
+- Ask for feedback afterwards, and ingest that into a set of recommendations that form a 'user profile' per-user
+- Integrate that feedback across users to get whole-app feedback!
+- Ask an actual author to review some story-writing logs
+- Tell ChatGPT to simulate a parent reading a book to their kid, to get target audience test data
